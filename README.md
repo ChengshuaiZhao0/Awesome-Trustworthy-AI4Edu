@@ -5,20 +5,21 @@
 **A curated list of papers on trustworthy generative AI (GenAI) for education**
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Survey](https://img.shields.io/badge/Survey-Coming_Soon-%238A91FA.svg)
+[![Survey](https://img.shields.io/badge/Survey-SSRN-%238A91FA.svg)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7622718)
 [![Papers](https://img.shields.io/badge/Papers-147-%23F2806B.svg)](#taxonomy)
 [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-%2340D9B0.svg)](https://github.com/ChengshuaiZhao0/Awesome-Trustworthy-AI4Edu/pulls)
 [![Last Commit](https://img.shields.io/github/last-commit/ChengshuaiZhao0/Awesome-Trustworthy-AI4Edu?label=Last%20Commit&color=ffb982)](https://github.com/ChengshuaiZhao0/Awesome-Trustworthy-AI4Edu/commits/main)
 
 </div>
 
-This repository accompanies our survey ***Trustworthy Education in the Era of Generative AI: A Survey*** and is organized along the same taxonomy.
+This repository accompanies our survey [***Trustworthy Education in the Era of Generative AI: A Survey***](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7622718) and is organized along the same taxonomy.
 
 > [!TIP]
 > Missing a paper or spotted an error? [Open an issue](https://github.com/ChengshuaiZhao0/Awesome-Trustworthy-AI4Edu/issues) or submit a pull request (see [Contributing](#contributing)).
 
 ## News
 
+- **[10/26/2026]** Our survey ***Trustworthy Education in the Era of Generative AI: A Survey*** is now available on [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7622718).
 - **[10/16/2026]** GitHub repository created with 147 papers organized by our survey's taxonomy. The survey will be available soon.
 
 ## Background
@@ -436,6 +437,7 @@ If this repository or our survey supports your research, we would appreciate a c
 @article{zhao2026trustworthy,
   title   = {Trustworthy Education in the Era of Generative AI: A Survey},
   author  = {Zhao, Chengshuai and Liu, Ziyan and Chaudhary, Kumar Satvik and Ting, Lo Pang-Yun and Liu, Huan},
+  journal = {Available at SSRN 7622718},
   year    = {2026}
 }
 ```
