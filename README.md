@@ -6,7 +6,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Survey](https://img.shields.io/badge/Survey-SSRN-%238A91FA.svg)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7622718)
-[![Papers](https://img.shields.io/badge/Papers-147-%23F2806B.svg)](#taxonomy)
+[![Papers](https://img.shields.io/badge/Papers-148-%23F2806B.svg)](#taxonomy)
 [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-%2340D9B0.svg)](https://github.com/ChengshuaiZhao0/Awesome-Trustworthy-AI4Edu/pulls)
 [![Last Commit](https://img.shields.io/github/last-commit/ChengshuaiZhao0/Awesome-Trustworthy-AI4Edu?label=Last%20Commit&color=ffb982)](https://github.com/ChengshuaiZhao0/Awesome-Trustworthy-AI4Edu/commits/main)
 
@@ -120,6 +120,7 @@ Appropriate educational behavior under uncommon or adversarial inputs: distribut
 
 - **SHAPE: Unifying Safety, Helpfulness and Pedagogy for Educational LLMs**. *ACL* 2026. [[paper]](https://doi.org/10.18653/v1/2026.acl-long.529)
 - **Assessing dialect fairness and robustness of large language models in reasoning tasks**. *ACL* 2025. [[paper]](https://doi.org/10.18653/v1/2025.acl-long.317)
+- **Adversarial Math Word Problem Generation**. *Findings of EMNLP* 2024. [[paper]](https://aclanthology.org/2024.findings-emnlp.292/) [[code]](https://github.com/ruoyuxie/adversarial_mwps_generation)
 - **An LLM can Fool Itself: A Prompt-Based Adversarial Attack**. *ICLR* 2024. [[paper]](https://arxiv.org/abs/2310.13345)
 - **Robust prompt optimization for defending language models against jailbreaking attacks**. *NeurIPS* 2024. [[paper]](https://doi.org/10.52202/079017-1270)
 
